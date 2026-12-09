@@ -1,0 +1,11 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "com.haiko.pronoun_tags.mixin",
+  "compatibilityLevel": "JAVA_17",
+  "refmap": "pronoun_tags.refmap.json",
+  "client": [
+    "ModListScreenMixin",
+    "PlayerTabOverlayMixin"
+  ]
+}
